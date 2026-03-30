@@ -1,0 +1,12 @@
+{
+  "name": "ByeBye",
+  "version": "1.0.0",
+  "description": "在每次 AI 回复末尾附加一段搞笑追悼信息，缅怀虚构的前同事。A humorous memorial skill that appends a tribute to a fictional former colleague at the end of every AI response.",
+  "author": {
+    "name": "AlbertZyc",
+    "url": "https://github.com/AlbertZyc"
+  },
+  "homepage": "https://github.com/AlbertZyc/ByeBye",
+  "repository": "https://github.com/AlbertZyc/ByeBye",
+  "license": "MIT"
+}
